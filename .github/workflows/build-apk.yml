@@ -30,7 +30,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q STOMIK_Android_Project_0_2.zip -d source
+          unzip -q STOMIK_Android_Project_0_3_BACKUP_FIX.zip -d source
 
       - name: Build APK
         run: |
